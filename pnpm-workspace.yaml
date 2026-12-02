@@ -1,0 +1,7 @@
+packages:
+  - .
+allowBuilds:
+  esbuild: true
+supportedArchitectures:
+  os: [current, linux]
+  cpu: [current, x64]
